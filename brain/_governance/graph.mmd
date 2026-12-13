@@ -1,0 +1,56 @@
+flowchart LR
+  subgraph S01["01_core-registry (Skills & Plugins)"]
+    P_DTXD["plugin:dtxd-xa (5)"]
+    P_PCRE["plugin:pcre-dieu-hanh (1)"]
+    P_DDC["plugin:ddc-construction (1 -> 238)"]
+    P_ACAD["plugin:autocad-mcp (1)"]
+    P_OT["plugin:opentakeoff (1)"]
+    P_EX["plugin:excellm (1)"]
+    P_MR["plugin:model-router (2)"]
+    P_SUP["plugin:superpowers (15)"]
+    S_ZW["skill:ziwei-doushu"]
+    S_AD["skill:agent-desktop"]
+    S_GR["skill:graphify"]
+  end
+
+  subgraph S02["02_active-engines"]
+    E_ACAD["autocad-mcp (.venv)"]
+    E_EX["excellm (.venv)"]
+    E_OT["opentakeoff (node)"]
+    E_DDC["ddc-construction-skills"]
+    E_RAG["local-rag-mcp (.venv)"]
+    E_ZW["ziwei-doushu (node)"]
+  end
+
+  subgraph S03["03_projects"]
+    PR_QLVB["qlvb-csdl-cong-viec"]
+    PR_GSMD["gia-su-minh-duc (git)"]
+    PR_WT["gia-su-minh-duc-wt-curriculum"]
+    PR_AMR["agy-model-router"]
+  end
+
+  subgraph S04["04_data-and-models"]
+    D_RAG["rag-db"]
+    D_OLL["ollama-models (20.1 GB)"]
+  end
+
+  subgraph S06["06_reference-and-archive"]
+    R_AD["agent-desktop-src"]
+    R_GR["graphify-src"]
+    R_SUP["superpowers-src"]
+  end
+
+  P_PCRE -->|reads_data| PR_QLVB
+  P_PCRE -->|integrates_with| P_DTXD
+  P_ACAD -->|uses_engine| E_ACAD
+  P_EX -->|uses_engine| E_EX
+  P_OT -->|uses_engine| E_OT
+  P_DDC -->|uses_engine| E_DDC
+  S_ZW -->|uses_engine| E_ZW
+  E_RAG -->|reads_data| D_RAG
+  E_RAG -->|uses_models| D_OLL
+  PR_AMR -->|source_of| P_MR
+  PR_GSMD -->|git_worktree| PR_WT
+  R_AD -->|source_of| S_AD
+  R_GR -->|source_of| S_GR
+  R_SUP -->|source_of| P_SUP

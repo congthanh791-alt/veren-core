@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "survivalMode": "survival",
+  "updatedAt": "2026-12-13T18:01:42.886Z",
+  "providers": {
+    "deepseek": {
+      "plan": "DeepSeek Account",
+      "remainingPct": 100,
+      "statusLabel": "ok",
+      "resetAt": null,
+      "note": "ACCOUNT_QUOTA - No balance available",
+      "updatedAt": "2026-12-13T13:52:26.772Z"
+    },
+    "codex": {
+      "plan": "Plus",
+      "remainingPct": 100,
+      "statusLabel": "ok",
+      "resetAt": null,
+      "note": "San sang review/code",
+      "updatedAt": "2026-12-13T13:52:50.357Z"
+    },
+    "claude": {
+      "plan": "Pro",
+      "remainingPct": 100,
+      "statusLabel": "ok",
+      "resetAt": null,
+      "note": "San sang phan bien",
+      "updatedAt": "2026-12-13T13:52:51.596Z"
+    }
+  },
+  "history": []
+}

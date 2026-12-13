@@ -1,0 +1,12 @@
+{
+  "name": "excellm",
+  "displayName": "ExceLLM (Excel MCP)",
+  "description": "Dual-engine Excel MCP server for Windows: control live open Microsoft Excel workbooks and VBA/macros via COM (pywin32), plus direct .xlsx file operations.",
+  "version": "1.2.0",
+  "repository": "https://github.com/mroshdy91/Excellm",
+  "suggestedPrompts": [
+    "Liệt kê các file Excel đang mở và tóm tắt cấu trúc các sheet hiện có",
+    "Đọc vùng dữ liệu đang chọn trong Excel, kiểm tra công thức và định dạng lại bảng tiêu đề",
+    "Tạo biểu đồ hoặc PivotTable từ bảng dữ liệu trong workbook đang mở và chụp ảnh xác minh"
+  ]
+}

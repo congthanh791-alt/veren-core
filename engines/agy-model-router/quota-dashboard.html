@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>4-Agent Quota & Routing Dashboard</title>
+<style>
+  :root { --bg:#0b1020; --card:#131a2e; --border:#243052; --text:#e6ecff; --muted:#94a3b8; --green:#22c55e; --yellow:#f59e0b; --red:#ef4444; --cyan:#38bdf8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); padding:24px; }
+  .wrap { max-width:1100px; margin:0 auto; }
+  h1 { margin:0 0 6px; font-size:24px; color:var(--cyan); }
+  .sub { color:var(--muted); font-size:13px; margin-bottom:20px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-bottom:20px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px; }
+  .card h2 { margin:0 0 10px; font-size:16px; display:flex; justify-content:space-between; align-items:center; }
+  .badge { font-size:11px; padding:2px 8px; border-radius:999px; background:#1e293b; color:var(--cyan); }
+  .metric { margin:10px 0; }
+  .row { display:flex; justify-content:space-between; font-size:13px; margin-bottom:4px; }
+  .bar { height:8px; background:#1e293b; border-radius:999px; overflow:hidden; }
+  .fill { height:100%; border-radius:999px; transition:width .3s; }
+  .meta { font-size:12px; color:var(--muted); margin-top:8px; line-height:1.5; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { text-align:left; padding:10px; border-bottom:1px solid var(--border); }
+  th { color:var(--muted); font-weight:600; }
+  code { background:#0f172a; padding:2px 6px; border-radius:6px; color:#7dd3fc; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>4-Agent Quota &amp; Routing Center</h1>
+  <div class="sub" id="updated"></div>
+  <div class="grid" id="cards"></div>
+  <div class="card" style="margin-bottom:16px">
+    <h2>Gợi ý Điều phối Thông minh (Smart Routing)</h2>
+    <table><thead><tr><th>Vai trò</th><th>Agent ưu tiên</th><th>Lý do</th></tr></thead><tbody id="routing"></tbody></table>
+  </div>
+  <div class="card">
+    <h2>Cập nhật nhanh từ PowerShell</h2>
+    <div class="meta">
+      <code>mesh-quota</code> xem tổng quan &nbsp;|&nbsp;
+      <code>quota-set codex 80 --plan Plus --reset "2026-12-20 08:00"</code> cập nhật Codex &nbsp;|&nbsp;
+      <code>quota-set claude 70 --plan Pro</code> cập nhật Claude &nbsp;|&nbsp;
+      <code>quota-ui</code> làm mới trang này
+    </div>
+  </div>
+</div>
+<script>
+const DATA = {"generatedAt":"2026-12-13T19:08:55.531Z","fromCache":false,"survivalMode":"survival","effectiveSurvival":"survival","antigravity":{"available":true,"exe":"C:\\Users\\Thanh\\.gemini\\bin\\agy.exe","geminiWeekly":72,"geminiWeeklyReset":"2026-12-20T00:58:15Z","gemini5h":88,"gemini5hReset":"2026-12-13T19:45:57Z","claudeWeekly":0,"claudeWeeklyReset":"2026-12-17T15:18:25Z","claude5h":"disabled","error":null},"deepseek":{"plan":"DeepSeek Account","remainingPct":100,"statusLabel":"ok","resetAt":null,"note":"ACCOUNT_QUOTA - No balance available","updatedAt":"2026-12-13T13:52:26.772Z","dshInstalled":true,"fccAvailable":true,"apiKeySet":false,"liveBalance":null,"recentFiles24h":8,"recentFiles7d":16},"codex":{"plan":"Plus","remainingPct":100,"statusLabel":"ok","resetAt":null,"note":"San sang review/code","updatedAt":"2026-12-13T13:52:50.357Z","exe":"C:\\Users\\Thanh\\AppData\\Local\\OpenAI\\Codex\\bin\\687af9035ca1144a\\codex.exe","recentFiles24h":4,"recentFiles7d":4},"claude":{"plan":"Pro","remainingPct":100,"statusLabel":"ok","resetAt":null,"note":"San sang phan bien","updatedAt":"2026-12-13T13:52:51.596Z"},"ollama":{"online":true,"models":["qwen3:14b","qwen2.5vl:7b","bge-m3:latest","qwen2.5:7b"],"hasDeep":true,"hasFast":true,"hasVision":true},"routing":[{"role":"Kiến trúc & Điều phối","pick":"Antigravity (Gemini 4 Neon / Orchestrator)","reason":"Gemini còn 72% tuần (88% 5h)"},{"role":"Code song song tốc độ cao","pick":"DeepSeek Harness (dsh-wt + fcc-dsh)","reason":"fcc-dsh sẵn sàng (không tốn quota Claude/GPT trên Antigravity)"},{"role":"Review độc lập","pick":"OpenAI Codex (codex review / codex-wt)","reason":"Codex đang ở mức 100%"},{"role":"Phản biện sâu & Văn bản","pick":"Claude Desktop (claude-desktop)","reason":"Pool Claude/GPT trên Antigravity = 0% → dùng trực tiếp app Claude Desktop"}],"history":[]};
+const colorOf = (pct) => pct === null || pct === undefined ? '#64748b' : pct <= 10 ? '#ef4444' : pct <= 35 ? '#f59e0b' : '#22c55e';
+const barHtml = (label, pct, sub) => `
+  <div class="metric">
+    <div class="row"><span>${label}</span><strong>${pct === null || pct === undefined ? 'N/A' : pct + '%'}</strong></div>
+    <div class="bar"><div class="fill" style="width:${pct ?? 0}%;background:${colorOf(pct)}"></div></div>
+    ${sub ? `<div class="meta">${sub}</div>` : ''}
+  </div>`;
+
+document.getElementById('updated').textContent = 'Cập nhật lúc: ' + new Date(DATA.generatedAt).toLocaleString('vi-VN');
+
+const cards = [
+  {
+    title: 'Antigravity', badge: DATA.antigravity.available ? 'LIVE' : 'OFFLINE',
+    body: barHtml('Gemini Tuần', DATA.antigravity.geminiWeekly, 'Reset: ' + (DATA.antigravity.geminiWeeklyReset || '—'))
+        + barHtml('Gemini 5h', DATA.antigravity.gemini5h, '')
+        + barHtml('Claude / GPT Tuần', DATA.antigravity.claudeWeekly, '5h: ' + (DATA.antigravity.claude5h ?? 'N/A'))
+  },
+  {
+    title: 'DeepSeek Harness', badge: DATA.deepseek.fccAvailable ? 'FREE BRIDGE' : 'API',
+    body: barHtml('Mức dự phòng', DATA.deepseek.remainingPct, 'Hoạt động: ' + DATA.deepseek.recentFiles24h + ' tệp/24h (' + DATA.deepseek.recentFiles7d + '/7d)<br>' + (DATA.deepseek.note || ''))
+  },
+  {
+    title: 'ChatGPT / Codex', badge: DATA.codex.exe ? 'CLI READY' : 'APP ONLY',
+    body: barHtml('Quota còn lại', DATA.codex.remainingPct, 'Plan: ' + DATA.codex.plan + '<br>Reset: ' + (DATA.codex.resetAt || '—'))
+  },
+  {
+    title: 'Claude Desktop', badge: 'DESKTOP',
+    body: barHtml('Quota còn lại', DATA.claude.remainingPct, 'Plan: ' + DATA.claude.plan + '<br>Reset: ' + (DATA.claude.resetAt || '—'))
+  }
+];
+
+document.getElementById('cards').innerHTML = cards.map(c =>
+  `<div class="card"><h2>${c.title}<span class="badge">${c.badge}</span></h2>${c.body}</div>`
+).join('');
+
+document.getElementById('routing').innerHTML = DATA.routing.map(r =>
+  `<tr><td><strong>${r.role}</strong></td><td style="color:#22c55e">${r.pick}</td><td style="color:#94a3b8">${r.reason}</td></tr>`
+).join('');
+</script>
+</body>
+</html>

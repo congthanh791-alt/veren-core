@@ -1,0 +1,11 @@
+{
+  "quota-check": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts\\session-quota-check.ps1",
+        "timeout": 20
+      }
+    ]
+  }
+}

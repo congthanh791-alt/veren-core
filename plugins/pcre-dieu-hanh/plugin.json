@@ -1,0 +1,14 @@
+{
+  "name": "pcre-dieu-hanh",
+  "displayName": "Điều hành Kiến tạo Đồng thuận (P-C-R-E)",
+  "version": "1.0.0",
+  "description": "Hệ 1 agent điều phối và 4 agent trụ cột P-C-R-E (Chiến lược P, Phản biện độc lập C, Nguồn lực & Công cụ R, Kiểm nghiệm & Đồng thuận E) phục vụ điều hành công việc hằng ngày, phân tầng dự án 90/10 và kiểm định đồng thuận Đảng - Nhà nước - Nhân dân.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "PCRE đầu ngày",
+    "PCRE trước khi ký: <tên văn bản hoặc chủ trương cần phản biện>",
+    "PCRE cuối ngày",
+    "PCRE toàn trình: <tên dự án hoặc chủ trương lớn>"
+  ],
+  "author": { "name": "UBND xã Bình Châu" }
+}

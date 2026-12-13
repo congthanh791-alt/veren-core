@@ -1,0 +1,2148 @@
+{
+  "repo_root": "E:\\AI\\02_active-engines\\ddc-construction-skills",
+  "count": 238,
+  "skills": [
+    {
+      "id": "1_DDC_Toolkit/Analytics/daily-progress-report",
+      "name": "daily-progress-report",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Analytics",
+      "description": "Generate automated daily progress reports from site data. Track work completed, labor hours, equipment usage, and weather conditions.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Analytics\\daily-progress-report\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Analytics/productivity-analyzer",
+      "name": "productivity-analyzer",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Analytics",
+      "description": "Analyze labor productivity from site data. Compare planned vs actual, identify trends, benchmark against industry standards.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Analytics\\productivity-analyzer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Analytics/project-kpi-dashboard",
+      "name": "project-kpi-dashboard",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Analytics",
+      "description": "Create interactive KPI dashboards for construction projects. Track schedule, cost, quality, and safety metrics in real-time.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Analytics\\project-kpi-dashboard\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/BIM-Analysis/bim-clash-detection",
+      "name": "bim-clash-detection",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "BIM-Analysis",
+      "description": "Detect and analyze geometric clashes in BIM models. Identify MEP, structural, and architectural conflicts before construction.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\BIM-Analysis\\bim-clash-detection\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/BIM-Analysis/bim-classification-ai",
+      "name": "bim-classification-ai",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "BIM-Analysis",
+      "description": "Classify BIM elements using AI and standard classification systems. Map elements to UniFormat, MasterFormat, OmniClass, and CWICR codes.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\BIM-Analysis\\bim-classification-ai\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/BIM-Analysis/bim-validation-report",
+      "name": "bim-validation-report",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "BIM-Analysis",
+      "description": "Generate comprehensive BIM model validation reports. Check data quality, completeness, and compliance with standards.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\BIM-Analysis\\bim-validation-report\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/BIM-Analysis/co2-carbon-footprint",
+      "name": "co2-carbon-footprint",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "BIM-Analysis",
+      "description": "Calculate CO2 emissions and carbon footprint from BIM model data. Analyze embodied carbon by material, element, and building system.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\BIM-Analysis\\co2-carbon-footprint\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/BIM-Analysis/ifc-qto-extraction",
+      "name": "ifc-qto-extraction",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "BIM-Analysis",
+      "description": "Extract quantities from IFC/Revit models for quantity takeoff. Uses DDC converters to get element counts, areas, volumes, lengths with grouping and reporting.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\BIM-Analysis\\ifc-qto-extraction\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/BIM-Analysis/progress-photo-analyzer",
+      "name": "progress-photo-analyzer",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "BIM-Analysis",
+      "description": "Analyze construction site photos to track progress, detect safety issues, and compare against BIM models using computer vision.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\BIM-Analysis\\progress-photo-analyzer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/BIM-Visualization/nobim-image-generator",
+      "name": "nobim-image-generator",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "BIM-Visualization",
+      "description": "Generate images and visualizations from Revit/IFC files without BIM software. Python-based noBIM tool for batch processing.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\BIM-Visualization\\nobim-image-generator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CAD-Converters/batch-cad-converter",
+      "name": "batch-cad-converter",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CAD-Converters",
+      "description": "Batch convert multiple CAD/BIM files (Revit, IFC, DWG, DGN) with progress tracking, error handling, and consolidated reporting.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CAD-Converters\\batch-cad-converter\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CAD-Converters/dgn-to-excel",
+      "name": "dgn-to-excel",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CAD-Converters",
+      "description": "Convert DGN files (v7-v8) to Excel databases. Extract elements, levels, and properties from infrastructure CAD files.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CAD-Converters\\dgn-to-excel\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CAD-Converters/dwg-to-excel",
+      "name": "dwg-to-excel",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CAD-Converters",
+      "description": "Convert AutoCAD DWG files (1983-2026) to Excel databases using DwgExporter CLI. Extract layers, blocks, attributes, and geometry data without Autodesk licenses.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CAD-Converters\\dwg-to-excel\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CAD-Converters/excel-to-bim",
+      "name": "excel-to-bim",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CAD-Converters",
+      "description": "Push Excel data back to BIM models. Update parameters, properties, and attributes from structured spreadsheets.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CAD-Converters\\excel-to-bim\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CAD-Converters/excel-to-rvt",
+      "name": "excel-to-rvt",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CAD-Converters",
+      "description": "Import Excel data into RVT projects. Update element parameters, create schedules, and sync external data sources.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CAD-Converters\\excel-to-rvt\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CAD-Converters/ifc-to-excel",
+      "name": "ifc-to-excel",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CAD-Converters",
+      "description": "Convert IFC files (2x3, 4x1, 4x3) to Excel databases using IfcExporter CLI. Extract BIM data, properties, and geometry without proprietary software.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CAD-Converters\\ifc-to-excel\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CAD-Converters/rvt-to-excel",
+      "name": "rvt-to-excel",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CAD-Converters",
+      "description": "Convert RVT/RFA files to Excel databases. Extract BIM element data, properties, and quantities.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CAD-Converters\\rvt-to-excel\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CAD-Converters/rvt-to-ifc",
+      "name": "rvt-to-ifc",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CAD-Converters",
+      "description": "Convert RVT files to IFC format. Support IFC2x3, IFC4, IFC4.3 with customizable export settings.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CAD-Converters\\rvt-to-ifc\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Closeout/as-built-tracker",
+      "name": "as-built-tracker",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Closeout",
+      "description": "Track as-built documentation and record drawings. Monitor submission status, manage revisions, and ensure completeness for handover.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Closeout\\as-built-tracker\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Closeout/warranty-tracker",
+      "name": "warranty-tracker",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Closeout",
+      "description": "Track and manage construction warranties. Monitor expiration dates, claims, and manufacturer documentation.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Closeout\\warranty-tracker\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Cost-Management/bim-cost-estimation-cwicr",
+      "name": "bim-cost-estimation-cwicr",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Cost-Management",
+      "description": "Automated cost estimation from BIM models using DDC CWICR database (8 national bases, 78,228 positions). AI classification + vector search for accurate pricing.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Cost-Management\\bim-cost-estimation-cwicr\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Cost-Management/budget-variance-analyzer",
+      "name": "budget-variance-analyzer",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Cost-Management",
+      "description": "Analyze budget vs actual cost variances. Identify overruns, forecast final costs, and generate variance reports.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Cost-Management\\budget-variance-analyzer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Cost-Management/cash-flow-forecaster",
+      "name": "cash-flow-forecaster",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Cost-Management",
+      "description": "Forecast project cash flow based on schedule and cost data. Generate S-curves and payment projections.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Cost-Management\\cash-flow-forecaster\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Cost-Management/change-order-processor",
+      "name": "change-order-processor",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Cost-Management",
+      "description": "Process and manage construction change orders. Track costs, approvals, and impact on schedule and budget.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Cost-Management\\change-order-processor\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Cost-Management/material-delivery-tracker",
+      "name": "material-delivery-tracker",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Cost-Management",
+      "description": "Track material deliveries, manage inventory, and coordinate logistics. Monitor delivery schedules and site storage.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Cost-Management\\material-delivery-tracker\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Cost-Management/payment-application-generator",
+      "name": "payment-application-generator",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Cost-Management",
+      "description": "Generate AIA-style payment applications. Track schedule of values, calculate retention, and produce payment documentation.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Cost-Management\\payment-application-generator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Cost-Management/subcontractor-payment-tracker",
+      "name": "subcontractor-payment-tracker",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Cost-Management",
+      "description": "Track subcontractor payments, lien waivers, and compliance. Manage payment schedules and documentation.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Cost-Management\\subcontractor-payment-tracker\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-assembly-builder",
+      "name": "cwicr-assembly-builder",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Build cost assemblies from CWICR work items. Combine multiple items into reusable templates for common construction elements.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-assembly-builder\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-bid-analyzer",
+      "name": "cwicr-bid-analyzer",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Analyze contractor bids against CWICR benchmarks. Identify pricing anomalies, compare bid components, and support bid evaluation decisions.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-bid-analyzer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-change-order",
+      "name": "cwicr-change-order",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Process construction change orders using CWICR data. Calculate cost impact, compare to original estimate, and generate change order documentation.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-change-order\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-comparison-tool",
+      "name": "cwicr-comparison-tool",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Compare cost estimates across projects, versions, and scenarios. Identify variances, benchmark against standards, and generate comparison reports.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-comparison-tool\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-cost-calculator",
+      "name": "cwicr-cost-calculator",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Calculate construction costs using DDC CWICR resource-based methodology. Break down costs into labor, materials, equipment with transparent pricing.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-cost-calculator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-crew-optimizer",
+      "name": "cwicr-crew-optimizer",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Optimize crew composition using CWICR labor norms. Balance productivity, cost, and skill requirements for construction crews.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-crew-optimizer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-data-loader",
+      "name": "cwicr-data-loader",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Load and parse DDC CWICR construction cost database from multiple formats: Parquet, Excel, CSV, Qdrant snapshots. Foundation for all CWICR operations.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-data-loader\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-data-validator",
+      "name": "cwicr-data-validator",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Validate CWICR data quality and estimate inputs. Check for errors, inconsistencies, outliers, and missing data.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-data-validator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-equipment-planner",
+      "name": "cwicr-equipment-planner",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Plan equipment requirements using CWICR norms. Calculate equipment hours, scheduling, utilization rates, and rental vs purchase analysis.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-equipment-planner\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-escalation",
+      "name": "cwicr-escalation",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Apply price escalation to CWICR estimates over time. Calculate inflation adjustments, material price indices, and labor rate increases.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-escalation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-historical-cost",
+      "name": "cwicr-historical-cost",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Track and analyze historical cost data using CWICR. Compare actual vs estimated costs, build project cost database, and improve future estimates.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-historical-cost\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-labor-scheduler",
+      "name": "cwicr-labor-scheduler",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Schedule labor crews based on CWICR norms and project timeline. Calculate crew sizes, shifts, and labor loading curves.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-labor-scheduler\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-location-factor",
+      "name": "cwicr-location-factor",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Apply geographic location factors to CWICR estimates. Adjust costs for regional labor rates, material prices, and market conditions.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-location-factor\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-material-procurement",
+      "name": "cwicr-material-procurement",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Generate material procurement lists from CWICR data. Calculate quantities with waste factors, group by supplier categories, and create purchase orders.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-material-procurement\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-material-substitution",
+      "name": "cwicr-material-substitution",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Find substitute materials using CWICR data. Identify equivalent alternatives based on function, cost, and availability.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-material-substitution\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-multilingual",
+      "name": "cwicr-multilingual",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Work with CWICR database across 26 languages. Cross-language matching, translation, and regional pricing.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-multilingual\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-overhead-markup",
+      "name": "cwicr-overhead-markup",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Apply overhead, profit, and markup to CWICR estimates. Calculate indirect costs, general conditions, and contractor margins.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-overhead-markup\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-productivity-tracker",
+      "name": "cwicr-productivity-tracker",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Track actual vs planned productivity using CWICR norms. Calculate productivity rates, identify variances, and generate performance reports.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-productivity-tracker\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-quantity-matcher",
+      "name": "cwicr-quantity-matcher",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Match BIM quantities to CWICR work items. Map element categories to cost codes, validate quantities, and generate cost-linked QTOs.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-quantity-matcher\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-rate-updater",
+      "name": "cwicr-rate-updater",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Update CWICR resource rates with current market prices. Integrate external price data, apply inflation adjustments, and maintain rate history.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-rate-updater\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-report-generator",
+      "name": "cwicr-report-generator",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Generate professional cost estimation reports from CWICR calculations. HTML, PDF, Excel outputs with charts and breakdowns.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-report-generator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-resource-analyzer",
+      "name": "cwicr-resource-analyzer",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Analyze construction resources (labor, materials, equipment) from DDC CWICR database. Calculate resource requirements, productivity metrics, and optimization recommendations.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-resource-analyzer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-risk-calculator",
+      "name": "cwicr-risk-calculator",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Calculate risk-adjusted cost estimates using CWICR data. Apply contingencies, Monte Carlo simulation, and probability distributions to cost estimates.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-risk-calculator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-schedule-integrator",
+      "name": "cwicr-schedule-integrator",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Integrate CWICR cost data with project schedules. Link work items to schedule activities, generate cost-loaded schedules, and cash flow projections.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-schedule-integrator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-subcontractor",
+      "name": "cwicr-subcontractor",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Analyze and compare subcontractor bids against CWICR benchmarks. Evaluate pricing, identify outliers, and support negotiation.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-subcontractor\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-takeoff-helper",
+      "name": "cwicr-takeoff-helper",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Assist with quantity takeoff using CWICR data. Calculate quantities from dimensions, apply waste factors, and suggest related work items.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-takeoff-helper\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-unit-converter",
+      "name": "cwicr-unit-converter",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Convert between construction measurement units. Handle metric/imperial conversion, area/volume calculations, and unit normalization for CWICR data.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-unit-converter\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-value-engineering",
+      "name": "cwicr-value-engineering",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Perform value engineering analysis using CWICR data. Identify cost-saving alternatives while maintaining function and quality.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-value-engineering\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-waste-calculator",
+      "name": "cwicr-waste-calculator",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Calculate material waste factors and losses using CWICR norms. Apply waste percentages, cutting losses, and spillage factors to material quantities.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-waste-calculator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/cwicr-work-breakdown",
+      "name": "cwicr-work-breakdown",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Break down CWICR work items into component resources. Decompose aggregate items, analyze resource composition, and generate detailed bills of resources.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\cwicr-work-breakdown\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/CWICR-Database/semantic-search-cwicr",
+      "name": "semantic-search-cwicr",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "CWICR-Database",
+      "description": "Semantic search in the DDC CWICR construction cost database using vector embeddings (BGE-M3, 1024-dim, per-language Qdrant collections). Find similar work items and resources for cost estimation across 8 national bases and 30 markets in 26 languages.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\CWICR-Database\\semantic-search-cwicr\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Document-Control/as-built-documentation",
+      "name": "as-built-documentation",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Document-Control",
+      "description": "Manage as-built documentation for project closeout. Track drawing markups, coordinate updates, and verify completeness.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Document-Control\\as-built-documentation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Document-Control/contract-clause-analyzer",
+      "name": "contract-clause-analyzer",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Document-Control",
+      "description": "Analyze construction contract clauses. Identify risks, obligations, and key terms using NLP.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Document-Control\\contract-clause-analyzer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Document-Control/meeting-minutes-generator",
+      "name": "meeting-minutes-generator",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Document-Control",
+      "description": "Generate structured construction meeting minutes. Track action items, decisions, and attendees.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Document-Control\\meeting-minutes-generator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Document-Control/rfi-management",
+      "name": "rfi-management",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Document-Control",
+      "description": "Complete RFI (Request for Information) management system. Create, track, route, and analyze RFIs with automatic notifications and response deadline tracking.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Document-Control\\rfi-management\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Document-Control/submittal-tracker",
+      "name": "submittal-tracker",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Document-Control",
+      "description": "Track construction submittals through the review process. Manage approvals, revisions, and compliance.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Document-Control\\submittal-tracker\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Field-Operations/daily-report-generator",
+      "name": "daily-report-generator",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Field-Operations",
+      "description": "Automatically generate daily construction reports from field data, worker inputs, weather, and progress photos. Creates professional PDF reports.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Field-Operations\\daily-report-generator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Field-Operations/progress-photo-analyzer",
+      "name": "progress-photo-analyzer",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Field-Operations",
+      "description": "Analyze field progress photos. Catalog, tag, and compare against planned progress.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Field-Operations\\progress-photo-analyzer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Field-Operations/punch-list-manager",
+      "name": "punch-list-manager",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Field-Operations",
+      "description": "Digital punch list management for construction project closeout. Track deficiencies, assign corrections, photo documentation, and completion verification.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Field-Operations\\punch-list-manager\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Field-Operations/safety-inspection",
+      "name": "safety-inspection",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Field-Operations",
+      "description": "Digital safety inspection system for construction sites. Checklists, hazard tracking, incident reporting, and compliance documentation.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Field-Operations\\safety-inspection\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Kaggle-Notebooks/5000-projects-analysis",
+      "name": "5000-projects-analysis",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Kaggle-Notebooks",
+      "description": "Analyze 5000+ IFC and Revit projects at scale for patterns, benchmarks, and insights. Big data analysis for construction.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Kaggle-Notebooks\\5000-projects-analysis\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Procurement/bid-analysis-comparator",
+      "name": "bid-analysis-comparator",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Procurement",
+      "description": "Compare and analyze contractor bids. Score proposals, identify scope gaps, and recommend selections.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Procurement\\bid-analysis-comparator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Procurement/material-procurement-tracker",
+      "name": "material-procurement-tracker",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Procurement",
+      "description": "Track material procurement from requisition to delivery. Monitor lead times, vendors, and costs.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Procurement\\material-procurement-tracker\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Procurement/material-tracker",
+      "name": "material-tracker",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Procurement",
+      "description": "Track material orders, deliveries, and inventory on construction sites. Monitor lead times, delivery status, and stock levels.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Procurement\\material-tracker\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Procurement/subcontractor-prequalification",
+      "name": "subcontractor-prequalification",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Procurement",
+      "description": "Prequalify subcontractors based on safety, financial, and performance criteria.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Procurement\\subcontractor-prequalification\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Project-Closeout/project-closeout-checklist",
+      "name": "project-closeout-checklist",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Project-Closeout",
+      "description": "Manage project closeout activities. Track completion of documentation, warranties, and final inspections.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Project-Closeout\\project-closeout-checklist\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Project-Closeout/punch-list-manager",
+      "name": "punch-list-manager",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Project-Closeout",
+      "description": "Manage construction punch lists for project closeout. Track deficiencies, assign corrections, and monitor completion status.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Project-Closeout\\punch-list-manager\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Resource-Management/equipment-fleet-manager",
+      "name": "equipment-fleet-manager",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Resource-Management",
+      "description": "Manage construction equipment fleet. Track utilization, maintenance, and assignments.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Resource-Management\\equipment-fleet-manager\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Resource-Management/labor-allocation",
+      "name": "labor-allocation",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Resource-Management",
+      "description": "Allocate and track labor resources across project activities. Balance workload, track attendance, and optimize crew assignments.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Resource-Management\\labor-allocation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Resource-Management/labor-productivity-analyzer",
+      "name": "labor-productivity-analyzer",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Resource-Management",
+      "description": "Analyze labor productivity by trade, activity, and location. Track efficiency and identify improvement opportunities.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Resource-Management\\labor-productivity-analyzer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Schedule-Integration/bim-to-schedule-4d",
+      "name": "bim-to-schedule-4d",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Schedule-Integration",
+      "description": "Link BIM elements to schedule activities for 4D simulation. Visualize construction sequence over time.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Schedule-Integration\\bim-to-schedule-4d\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Schedule-Integration/schedule-cost-link",
+      "name": "schedule-cost-link",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Schedule-Integration",
+      "description": "Link schedule activities to cost items. Create cost-loaded schedules, generate cash flow curves, and track earned value.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Schedule-Integration\\schedule-cost-link\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Schedule-Integration/weather-impact-scheduler",
+      "name": "weather-impact-scheduler",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Schedule-Integration",
+      "description": "Analyze weather impact on construction schedule. Predict delays and adjust activities based on forecast.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Schedule-Integration\\weather-impact-scheduler\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Schedule-Management/bim-to-schedule-4d",
+      "name": "bim-to-schedule-4d",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Schedule-Management",
+      "description": "Create 4D construction simulations by linking BIM models with project schedules.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Schedule-Management\\bim-to-schedule-4d\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Schedule-Management/critical-path-analyzer",
+      "name": "critical-path-analyzer",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Schedule-Management",
+      "description": "Analyze project critical path from schedule data. Identify critical activities, calculate float, and assess schedule risk.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Schedule-Management\\critical-path-analyzer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Schedule-Management/schedule-delay-analyzer",
+      "name": "schedule-delay-analyzer",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Schedule-Management",
+      "description": "Analyze schedule delays, identify causes, and calculate time impacts using delay analysis methods.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Schedule-Management\\schedule-delay-analyzer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Sustainability/carbon-calculator",
+      "name": "carbon-calculator",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Sustainability",
+      "description": "Calculate embodied carbon in construction materials. Track CO2 emissions, compare alternatives, and generate sustainability reports.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Sustainability\\carbon-calculator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "1_DDC_Toolkit/Sustainability/co2-carbon-footprint",
+      "name": "co2-carbon-footprint",
+      "category": "1_DDC_Toolkit",
+      "subcategory": "Sustainability",
+      "description": "Calculate and track CO2 emissions and carbon footprint for construction projects.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\1_DDC_Toolkit\\Sustainability\\co2-carbon-footprint\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/1.1-Data-Evolution/data-evolution-analysis",
+      "name": "data-evolution-analysis",
+      "category": "2_DDC_Book",
+      "subcategory": "1.1-Data-Evolution",
+      "description": "Analyze data evolution patterns in construction organizations. Assess digital maturity and data strategy for construction companies",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\1.1-Data-Evolution\\data-evolution-analysis\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/1.1-Data-Evolution/historical-data-manager",
+      "name": "historical-data-manager",
+      "category": "2_DDC_Book",
+      "subcategory": "1.1-Data-Evolution",
+      "description": "Extract, clean, and organize legacy construction data from archives. Migrate historical project data, cost records, and schedules into modern formats.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\1.1-Data-Evolution\\historical-data-manager\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/1.2-Data-Silos-Integration/data-silo-detection",
+      "name": "data-silo-detection",
+      "category": "2_DDC_Book",
+      "subcategory": "1.2-Data-Silos-Integration",
+      "description": "Detect and map data silos in construction organizations. Identify disconnected data sources and integration opportunities",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\1.2-Data-Silos-Integration\\data-silo-detection\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/1.2-Data-Silos-Integration/data-source-audit",
+      "name": "data-source-audit",
+      "category": "2_DDC_Book",
+      "subcategory": "1.2-Data-Silos-Integration",
+      "description": "Comprehensive audit of all construction data sources and systems. Map data flows, identify silos, assess quality, and create integration roadmap.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\1.2-Data-Silos-Integration\\data-source-audit\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/1.2-Data-Silos-Integration/erp-integration-analysis",
+      "name": "erp-integration-analysis",
+      "category": "2_DDC_Book",
+      "subcategory": "1.2-Data-Silos-Integration",
+      "description": "Analyze ERP system integration for construction data flows. Map and optimize data flows between ERP modules",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\1.2-Data-Silos-Integration\\erp-integration-analysis\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.1-Data-Types-Classification/csv-handler",
+      "name": "csv-handler",
+      "category": "2_DDC_Book",
+      "subcategory": "2.1-Data-Types-Classification",
+      "description": "Handle CSV files from construction software exports. Auto-detect delimiters, encodings, and clean messy data.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.1-Data-Types-Classification\\csv-handler\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.1-Data-Types-Classification/data-profiler",
+      "name": "data-profiler",
+      "category": "2_DDC_Book",
+      "subcategory": "2.1-Data-Types-Classification",
+      "description": "Profile construction data to understand characteristics, distributions, quality metrics, and patterns. Essential for data quality assessment and ETL planning.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.1-Data-Types-Classification\\data-profiler\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.1-Data-Types-Classification/data-type-classifier",
+      "name": "data-type-classifier",
+      "category": "2_DDC_Book",
+      "subcategory": "2.1-Data-Types-Classification",
+      "description": "Classify construction data by type (structured, unstructured, semi-structured). Analyze data sources and recommend appropriate storage/processing methods",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.1-Data-Types-Classification\\data-type-classifier\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.1-Data-Types-Classification/json-parser",
+      "name": "json-parser",
+      "category": "2_DDC_Book",
+      "subcategory": "2.1-Data-Types-Classification",
+      "description": "Parse and validate JSON data from construction APIs, IoT sensors, and BIM exports. Transform nested JSON to flat DataFrames.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.1-Data-Types-Classification\\json-parser\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.1-Data-Types-Classification/sql-query-builder",
+      "name": "sql-query-builder",
+      "category": "2_DDC_Book",
+      "subcategory": "2.1-Data-Types-Classification",
+      "description": "Build SQL queries for construction databases. Generate optimized SQL queries for construction data retrieval",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.1-Data-Types-Classification\\sql-query-builder\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.1-Data-Types-Classification/xml-reader",
+      "name": "xml-reader",
+      "category": "2_DDC_Book",
+      "subcategory": "2.1-Data-Types-Classification",
+      "description": "Read and parse XML from construction systems - P6 schedules, BSDD exports, IFC-XML, COBie-XML. Convert to pandas DataFrames.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.1-Data-Types-Classification\\xml-reader\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.2-Open-Data-Standards/ontology-mapper",
+      "name": "ontology-mapper",
+      "category": "2_DDC_Book",
+      "subcategory": "2.2-Open-Data-Standards",
+      "description": "Map construction data to standard ontologies. Create semantic mappings between different data schemas",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.2-Open-Data-Standards\\ontology-mapper\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.2-Open-Data-Standards/open-data-integrator",
+      "name": "open-data-integrator",
+      "category": "2_DDC_Book",
+      "subcategory": "2.2-Open-Data-Standards",
+      "description": "Integrate open construction datasets. Combine open data sources for enhanced analysis",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.2-Open-Data-Standards\\open-data-integrator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.2-Open-Data-Standards/price-api",
+      "name": "price-api",
+      "category": "2_DDC_Book",
+      "subcategory": "2.2-Open-Data-Standards",
+      "description": "Fetch construction material prices from open APIs. Track price trends, regional variations, and update cost databases.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.2-Open-Data-Standards\\price-api\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.2-Open-Data-Standards/weather-api",
+      "name": "weather-api",
+      "category": "2_DDC_Book",
+      "subcategory": "2.2-Open-Data-Standards",
+      "description": "Fetch weather data for construction scheduling. Historical data, forecasts, and risk assessment for outdoor work.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.2-Open-Data-Standards\\weather-api\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.3-Pandas-LLM-Analysis/df-merger",
+      "name": "df-merger",
+      "category": "2_DDC_Book",
+      "subcategory": "2.3-Pandas-LLM-Analysis",
+      "description": "Merge pandas DataFrames from multiple construction sources. Handle different schemas, keys, and data quality issues.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.3-Pandas-LLM-Analysis\\df-merger\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.3-Pandas-LLM-Analysis/llm-data-automation",
+      "name": "llm-data-automation",
+      "category": "2_DDC_Book",
+      "subcategory": "2.3-Pandas-LLM-Analysis",
+      "description": "Automate construction data processing using LLM (ChatGPT, Claude, LLaMA). Generate Python/Pandas scripts, extract data from documents, and create automated pipelines without deep programming knowledge.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.3-Pandas-LLM-Analysis\\llm-data-automation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.3-Pandas-LLM-Analysis/pandas-construction-analysis",
+      "name": "pandas-construction-analysis",
+      "category": "2_DDC_Book",
+      "subcategory": "2.3-Pandas-LLM-Analysis",
+      "description": "Comprehensive Pandas toolkit for construction data analysis. Filter, group, aggregate BIM elements, calculate quantities, merge datasets, and generate reports from structured construction data.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.3-Pandas-LLM-Analysis\\pandas-construction-analysis\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.3-Pandas-LLM-Analysis/rag-construction",
+      "name": "rag-construction",
+      "category": "2_DDC_Book",
+      "subcategory": "2.3-Pandas-LLM-Analysis",
+      "description": "Build RAG systems for construction knowledge bases. Create searchable AI-powered construction document systems",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.3-Pandas-LLM-Analysis\\rag-construction\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.4-PDF-CAD-to-Data/cad-to-data",
+      "name": "cad-to-data",
+      "category": "2_DDC_Book",
+      "subcategory": "2.4-PDF-CAD-to-Data",
+      "description": "Convert CAD/BIM files to structured data. Extract element data from Revit, IFC, DWG, DGN files.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.4-PDF-CAD-to-Data\\cad-to-data\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.4-PDF-CAD-to-Data/drawing-analyzer",
+      "name": "drawing-analyzer",
+      "category": "2_DDC_Book",
+      "subcategory": "2.4-PDF-CAD-to-Data",
+      "description": "Analyze construction drawings to extract dimensions, annotations, symbols, and metadata. Support quantity takeoff and design review automation.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.4-PDF-CAD-to-Data\\drawing-analyzer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.4-PDF-CAD-to-Data/image-to-data",
+      "name": "image-to-data",
+      "category": "2_DDC_Book",
+      "subcategory": "2.4-PDF-CAD-to-Data",
+      "description": "Extract data from construction images using AI Vision. Analyze site photos, scanned documents, drawings.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.4-PDF-CAD-to-Data\\image-to-data\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.4-PDF-CAD-to-Data/pdf-to-structured",
+      "name": "pdf-to-structured",
+      "category": "2_DDC_Book",
+      "subcategory": "2.4-PDF-CAD-to-Data",
+      "description": "Extract structured data from construction PDFs. Convert specifications, BOMs, schedules, and reports from PDF to Excel/CSV/JSON. Use OCR for scanned documents and pdfplumber for native PDFs.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.4-PDF-CAD-to-Data\\pdf-to-structured\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.4-PDF-CAD-to-Data/specification-extractor",
+      "name": "specification-extractor",
+      "category": "2_DDC_Book",
+      "subcategory": "2.4-PDF-CAD-to-Data",
+      "description": "Extract structured data from construction specifications. Parse CSI sections, requirements, submittals, and product data from spec documents.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.4-PDF-CAD-to-Data\\specification-extractor\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.5-Data-Modeling-Standards/data-model-designer",
+      "name": "data-model-designer",
+      "category": "2_DDC_Book",
+      "subcategory": "2.5-Data-Modeling-Standards",
+      "description": "Design data models for construction projects. Create entity-relationship diagrams, define schemas, and generate database structures.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.5-Data-Modeling-Standards\\data-model-designer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.5-Data-Modeling-Standards/standards-compliance-checker",
+      "name": "standards-compliance-checker",
+      "category": "2_DDC_Book",
+      "subcategory": "2.5-Data-Modeling-Standards",
+      "description": "Check data compliance with construction standards. Validate data against ISO 19650, IFC, COBie, UniFormat standards.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.5-Data-Modeling-Standards\\standards-compliance-checker\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.6-Data-Quality-Validation/data-anomaly-detector",
+      "name": "data-anomaly-detector",
+      "category": "2_DDC_Book",
+      "subcategory": "2.6-Data-Quality-Validation",
+      "description": "Detect anomalies and outliers in construction data: unusual costs, schedule variances, productivity spikes. Statistical and ML-based detection methods.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.6-Data-Quality-Validation\\data-anomaly-detector\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.6-Data-Quality-Validation/data-lineage-tracker",
+      "name": "data-lineage-tracker",
+      "category": "2_DDC_Book",
+      "subcategory": "2.6-Data-Quality-Validation",
+      "description": "Track data origin, transformations, and flow through construction systems. Essential for audit trails, compliance, and debugging data issues.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.6-Data-Quality-Validation\\data-lineage-tracker\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.6-Data-Quality-Validation/data-quality-check",
+      "name": "data-quality-check",
+      "category": "2_DDC_Book",
+      "subcategory": "2.6-Data-Quality-Validation",
+      "description": "Assess construction data quality using completeness, accuracy, consistency, timeliness, and validity metrics. Automated validation with regex patterns, thresholds, and reporting.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.6-Data-Quality-Validation\\data-quality-check\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/2.6-Data-Quality-Validation/validation-rules-builder",
+      "name": "validation-rules-builder",
+      "category": "2_DDC_Book",
+      "subcategory": "2.6-Data-Quality-Validation",
+      "description": "Build validation rules for construction data. Create RegEx and logic-based validation for BIM elements, cost codes, and schedule data.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\2.6-Data-Quality-Validation\\validation-rules-builder\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/3.1-Cost-Estimation/cost-estimation-resource",
+      "name": "cost-estimation-resource",
+      "category": "2_DDC_Book",
+      "subcategory": "3.1-Cost-Estimation",
+      "description": "Calculate construction costs using resource-based method. Estimate project costs from work items, physical resource norms, and current prices.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\3.1-Cost-Estimation\\cost-estimation-resource\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/3.1-Cost-Estimation/estimate-builder",
+      "name": "estimate-builder",
+      "category": "2_DDC_Book",
+      "subcategory": "3.1-Cost-Estimation",
+      "description": "Build construction project estimates. Generate detailed cost breakdowns with labor, materials, equipment, and overhead.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\3.1-Cost-Estimation\\estimate-builder\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/3.1-Cost-Estimation/historical-cost-analyzer",
+      "name": "historical-cost-analyzer",
+      "category": "2_DDC_Book",
+      "subcategory": "3.1-Cost-Estimation",
+      "description": "Analyze historical construction costs for benchmarking, trend analysis, and estimating calibration. Compare projects, track escalation, identify patterns.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\3.1-Cost-Estimation\\historical-cost-analyzer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/3.1-Cost-Estimation/labor-rate",
+      "name": "labor-rate",
+      "category": "2_DDC_Book",
+      "subcategory": "3.1-Cost-Estimation",
+      "description": "Calculate construction labor rates with overhead, benefits, and productivity factors. Regional rate databases and crew composition.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\3.1-Cost-Estimation\\labor-rate\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/3.1-Cost-Estimation/unit-price-database-manager",
+      "name": "unit-price-database-manager",
+      "category": "2_DDC_Book",
+      "subcategory": "3.1-Cost-Estimation",
+      "description": "Manage construction unit price databases: update prices, track vendors, apply location factors, maintain historical records. Essential for accurate estimating.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\3.1-Cost-Estimation\\unit-price-database-manager\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/3.2-QTO-Auto-Estimates/auto-estimate-generator",
+      "name": "auto-estimate-generator",
+      "category": "2_DDC_Book",
+      "subcategory": "3.2-QTO-Auto-Estimates",
+      "description": "Automatically generate estimates from QTO data. Apply pricing rules to BIM quantities for cost estimates.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\3.2-QTO-Auto-Estimates\\auto-estimate-generator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/3.2-QTO-Auto-Estimates/bim-qto",
+      "name": "bim-qto",
+      "category": "2_DDC_Book",
+      "subcategory": "3.2-QTO-Auto-Estimates",
+      "description": "Extract quantities from BIM/CAD data for cost estimation. Group by type, level, zone. Generate QTO reports.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\3.2-QTO-Auto-Estimates\\bim-qto\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/3.2-QTO-Auto-Estimates/qto-report",
+      "name": "qto-report",
+      "category": "2_DDC_Book",
+      "subcategory": "3.2-QTO-Auto-Estimates",
+      "description": "Generate Quantity Take-Off (QTO) reports from BIM/CAD data. Extract volumes, areas, counts by category. Group elements, apply calculation rules, and create cost estimates automatically.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\3.2-QTO-Auto-Estimates\\qto-report\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/3.3-4D-BIM-CO2-Simulation/4d-simulation",
+      "name": "4d-simulation",
+      "category": "2_DDC_Book",
+      "subcategory": "3.3-4D-BIM-CO2-Simulation",
+      "description": "Create 4D construction simulations by linking BIM elements to project schedules. Generate time-based visualizations, sequence analysis, and construction phasing with Gantt integration.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\3.3-4D-BIM-CO2-Simulation\\4d-simulation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/3.3-4D-BIM-CO2-Simulation/co2-estimation",
+      "name": "co2-estimation",
+      "category": "2_DDC_Book",
+      "subcategory": "3.3-4D-BIM-CO2-Simulation",
+      "description": "Calculate carbon footprint of construction projects. Estimate CO2 emissions from materials, transportation, and construction processes using emission factors databases.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\3.3-4D-BIM-CO2-Simulation\\co2-estimation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/3.3-4D-BIM-CO2-Simulation/gantt-chart",
+      "name": "gantt-chart",
+      "category": "2_DDC_Book",
+      "subcategory": "3.3-4D-BIM-CO2-Simulation",
+      "description": "Generate Gantt charts for construction scheduling. Create visual project timelines with dependencies and progress tracking.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\3.3-4D-BIM-CO2-Simulation\\gantt-chart\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/3.3-4D-BIM-CO2-Simulation/lifecycle-carbon-calculator",
+      "name": "lifecycle-carbon-calculator",
+      "category": "2_DDC_Book",
+      "subcategory": "3.3-4D-BIM-CO2-Simulation",
+      "description": "Calculate embodied carbon and lifecycle emissions for construction materials and projects. Support sustainable design decisions with carbon data.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\3.3-4D-BIM-CO2-Simulation\\lifecycle-carbon-calculator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/3.3-4D-BIM-CO2-Simulation/resource-leveler",
+      "name": "resource-leveler",
+      "category": "2_DDC_Book",
+      "subcategory": "3.3-4D-BIM-CO2-Simulation",
+      "description": "Level and optimize construction resource allocation across project schedule. Balance labor, equipment usage, and avoid overallocation while maintaining critical path.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\3.3-4D-BIM-CO2-Simulation\\resource-leveler\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/3.4-ERP-Integration/erp-data-extractor",
+      "name": "erp-data-extractor",
+      "category": "2_DDC_Book",
+      "subcategory": "3.4-ERP-Integration",
+      "description": "Extract and analyze data from construction ERP systems. Pull project data for analytics, reporting, and integration.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\3.4-ERP-Integration\\erp-data-extractor\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/3.5-Interoperability/interoperability-analyzer",
+      "name": "interoperability-analyzer",
+      "category": "2_DDC_Book",
+      "subcategory": "3.5-Interoperability",
+      "description": "Analyze data interoperability issues in construction projects. Identify format incompatibilities and data loss points.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\3.5-Interoperability\\interoperability-analyzer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.1-Analytics-KPI-Dashboard/data-visualization",
+      "name": "data-visualization",
+      "category": "2_DDC_Book",
+      "subcategory": "4.1-Analytics-KPI-Dashboard",
+      "description": "Create visualizations for construction data. Generate charts, graphs, heatmaps, and interactive dashboards using Matplotlib, Seaborn, and Plotly for project analysis and reporting.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.1-Analytics-KPI-Dashboard\\data-visualization\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.1-Analytics-KPI-Dashboard/decision-support",
+      "name": "decision-support",
+      "category": "2_DDC_Book",
+      "subcategory": "4.1-Analytics-KPI-Dashboard",
+      "description": "Provide data-driven decision support for construction. Analyze multiple factors and recommend optimal project decisions.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.1-Analytics-KPI-Dashboard\\decision-support\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.1-Analytics-KPI-Dashboard/kpi-dashboard",
+      "name": "kpi-dashboard",
+      "category": "2_DDC_Book",
+      "subcategory": "4.1-Analytics-KPI-Dashboard",
+      "description": "Build KPI dashboards for construction projects. Track CPI, SPI, quality, safety metrics in real-time.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.1-Analytics-KPI-Dashboard\\kpi-dashboard\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.1-Analytics-KPI-Dashboard/predictive-analytics-construction",
+      "name": "predictive-analytics-construction",
+      "category": "2_DDC_Book",
+      "subcategory": "4.1-Analytics-KPI-Dashboard",
+      "description": "Forecast project outcomes using historical data: cost overruns, schedule delays, risk probabilities. Machine learning models for construction prediction.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.1-Analytics-KPI-Dashboard\\predictive-analytics-construction\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.1-Analytics-KPI-Dashboard/scenario-planner",
+      "name": "scenario-planner",
+      "category": "2_DDC_Book",
+      "subcategory": "4.1-Analytics-KPI-Dashboard",
+      "description": "What-if analysis for construction projects: model different scenarios and their cost/schedule/resource impacts. Compare alternatives and optimize decisions.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.1-Analytics-KPI-Dashboard\\scenario-planner\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.2-ETL-Automation/airflow-dag",
+      "name": "airflow-dag",
+      "category": "2_DDC_Book",
+      "subcategory": "4.2-ETL-Automation",
+      "description": "Create Apache Airflow DAGs for construction data pipelines. Orchestrate ETL, validation, and reporting workflows.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.2-ETL-Automation\\airflow-dag\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.2-ETL-Automation/etl-pipeline",
+      "name": "etl-pipeline",
+      "category": "2_DDC_Book",
+      "subcategory": "4.2-ETL-Automation",
+      "description": "Build automated ETL (Extract-Transform-Load) pipelines for construction data. Process PDFs, Excel, BIM exports. Generate reports, dashboards, and integrate with other systems. Orchestrate with Airflow or n8n.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.2-ETL-Automation\\etl-pipeline\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.2-ETL-Automation/pdf-report-generator",
+      "name": "pdf-report-generator",
+      "category": "2_DDC_Book",
+      "subcategory": "4.2-ETL-Automation",
+      "description": "Automatically generate PDF reports from construction data. Create formatted project reports with charts and tables.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.2-ETL-Automation\\pdf-report-generator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.2-ETL-Automation/workflow-automation",
+      "name": "workflow-automation",
+      "category": "2_DDC_Book",
+      "subcategory": "4.2-ETL-Automation",
+      "description": "Automate construction data workflows. Build ETL pipelines and DAG workflows for recurring tasks.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.2-ETL-Automation\\workflow-automation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.3-BIM-Validation-Pipeline/bim-consistency-checker",
+      "name": "bim-consistency-checker",
+      "category": "2_DDC_Book",
+      "subcategory": "4.3-BIM-Validation-Pipeline",
+      "description": "Check BIM model consistency: naming conventions, parameter completeness, spatial relationships, and data integrity across model elements.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.3-BIM-Validation-Pipeline\\bim-consistency-checker\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.3-BIM-Validation-Pipeline/bim-validation-pipeline",
+      "name": "bim-validation-pipeline",
+      "category": "2_DDC_Book",
+      "subcategory": "4.3-BIM-Validation-Pipeline",
+      "description": "Build automated BIM validation pipelines for IFC/Revit data. Continuous validation against IDS, LOD requirements, COBie, and project-specific BEP standards.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.3-BIM-Validation-Pipeline\\bim-validation-pipeline\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.3-BIM-Validation-Pipeline/clash-resolution-analyzer",
+      "name": "clash-resolution-analyzer",
+      "category": "2_DDC_Book",
+      "subcategory": "4.3-BIM-Validation-Pipeline",
+      "description": "Analyze BIM clash detection results and suggest resolutions. Prioritize clashes, identify patterns, assign responsibility, and track resolution status.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.3-BIM-Validation-Pipeline\\clash-resolution-analyzer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.3-BIM-Validation-Pipeline/ids-checker",
+      "name": "ids-checker",
+      "category": "2_DDC_Book",
+      "subcategory": "4.3-BIM-Validation-Pipeline",
+      "description": "Check BIM data against IDS (Information Delivery Specification). Validate model information requirements and compliance.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.3-BIM-Validation-Pipeline\\ids-checker\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.4-Vector-Search-BigData/big-data-analysis",
+      "name": "big-data-analysis",
+      "category": "2_DDC_Book",
+      "subcategory": "4.4-Vector-Search-BigData",
+      "description": "Analyze large-scale construction datasets. Process thousands of projects for patterns, benchmarks, and predictive insights.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.4-Vector-Search-BigData\\big-data-analysis\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.4-Vector-Search-BigData/parquet-converter",
+      "name": "parquet-converter",
+      "category": "2_DDC_Book",
+      "subcategory": "4.4-Vector-Search-BigData",
+      "description": "Convert construction data to/from Parquet format. Optimize storage, enable fast queries, and integrate with data lakehouses.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.4-Vector-Search-BigData\\parquet-converter\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.4-Vector-Search-BigData/vector-search",
+      "name": "vector-search",
+      "category": "2_DDC_Book",
+      "subcategory": "4.4-Vector-Search-BigData",
+      "description": "Implement semantic vector search for construction data. Build AI-powered search using embeddings and vector databases (Qdrant, ChromaDB) for intelligent querying of specifications, standards, and project documents.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.4-Vector-Search-BigData\\vector-search\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.5-ML-Cost-Prediction/cost-prediction",
+      "name": "cost-prediction",
+      "category": "2_DDC_Book",
+      "subcategory": "4.5-ML-Cost-Prediction",
+      "description": "Predict construction project costs using Machine Learning. Use Linear Regression, K-Nearest Neighbors, and Random Forest models on historical project data. Train, evaluate, and deploy cost prediction models.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.5-ML-Cost-Prediction\\cost-prediction\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.5-ML-Cost-Prediction/duration-prediction",
+      "name": "duration-prediction",
+      "category": "2_DDC_Book",
+      "subcategory": "4.5-ML-Cost-Prediction",
+      "description": "Predict project duration using k-NN and regression. Estimate timeline based on similar historical projects.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.5-ML-Cost-Prediction\\duration-prediction\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.5-ML-Cost-Prediction/ml-model-builder",
+      "name": "ml-model-builder",
+      "category": "2_DDC_Book",
+      "subcategory": "4.5-ML-Cost-Prediction",
+      "description": "Build ML models for construction predictions. Train and evaluate custom models for cost, duration, and risk prediction.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.5-ML-Cost-Prediction\\ml-model-builder\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.5-ML-Cost-Prediction/ml-model-retrainer",
+      "name": "ml-model-retrainer",
+      "category": "2_DDC_Book",
+      "subcategory": "4.5-ML-Cost-Prediction",
+      "description": "Automated pipeline for retraining ML models with new construction data. Monitor model drift, trigger retraining, and validate model performance.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.5-ML-Cost-Prediction\\ml-model-retrainer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/4.5-ML-Cost-Prediction/schedule-forecaster",
+      "name": "schedule-forecaster",
+      "category": "2_DDC_Book",
+      "subcategory": "4.5-ML-Cost-Prediction",
+      "description": "Predict project completion dates using ML models. Forecast schedule delays based on current progress, historical patterns, and risk factors.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\4.5-ML-Cost-Prediction\\schedule-forecaster\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "2_DDC_Book/5.1-Digital-Maturity-Strategy/digital-maturity-assessment",
+      "name": "digital-maturity-assessment",
+      "category": "2_DDC_Book",
+      "subcategory": "5.1-Digital-Maturity-Strategy",
+      "description": "Assess organization's digital transformation readiness. Evaluate data culture, technology adoption, and process maturity.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\2_DDC_Book\\5.1-Digital-Maturity-Strategy\\digital-maturity-assessment\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/AI-Agents/llm-document-extraction",
+      "name": "llm-document-extraction",
+      "category": "3_DDC_Insights",
+      "subcategory": "AI-Agents",
+      "description": "Extract structured data from construction documents using LLMs. Process RFIs, submittals, contracts, specifications. Convert unstructured PDFs to structured JSON/Excel.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\AI-Agents\\llm-document-extraction\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/AI-Agents/multi-agent-estimation",
+      "name": "multi-agent-estimation",
+      "category": "3_DDC_Insights",
+      "subcategory": "AI-Agents",
+      "description": "Build multi-agent AI systems for construction estimation. Use CrewAI/LangGraph to orchestrate specialized agents: QTO agent, pricing agent, validation agent. Automate complex estimation workflows.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\AI-Agents\\multi-agent-estimation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Automation-Workflows/n8n-cost-estimation",
+      "name": "n8n-cost-estimation",
+      "category": "3_DDC_Insights",
+      "subcategory": "Automation-Workflows",
+      "description": "Build n8n pipeline for automated cost estimation from Revit/IFC using DDC CWICR database and LLM classification.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Automation-Workflows\\n8n-cost-estimation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Automation-Workflows/n8n-daily-report",
+      "name": "n8n-daily-report",
+      "category": "3_DDC_Insights",
+      "subcategory": "Automation-Workflows",
+      "description": "Automate daily construction report generation using n8n workflow automation.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Automation-Workflows\\n8n-daily-report\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Automation-Workflows/n8n-photo-report",
+      "name": "n8n-photo-report",
+      "category": "3_DDC_Insights",
+      "subcategory": "Automation-Workflows",
+      "description": "Automate construction photo report generation using n8n with AI-powered image analysis.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Automation-Workflows\\n8n-photo-report\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Automation-Workflows/n8n-project-management",
+      "name": "n8n-project-management",
+      "category": "3_DDC_Insights",
+      "subcategory": "Automation-Workflows",
+      "description": "Build a complete project management system with Telegram bot, task distribution, and photo reports using n8n. Based on DDC Project Management repository.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Automation-Workflows\\n8n-project-management\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Automation-Workflows/n8n-pto-pipeline",
+      "name": "n8n-pto-pipeline",
+      "category": "3_DDC_Insights",
+      "subcategory": "Automation-Workflows",
+      "description": "Create n8n workflow for daily task assignment from PTO engineer to foreman via Telegram bot with status reporting.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Automation-Workflows\\n8n-pto-pipeline\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Field-Automation/telegram-field-bot",
+      "name": "telegram-field-bot",
+      "category": "3_DDC_Insights",
+      "subcategory": "Field-Automation",
+      "description": "Build Telegram bots for construction field workers. Real-time reporting, photo uploads, task assignments, progress tracking. Integrate with n8n for automated workflows.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Field-Automation\\telegram-field-bot\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Field-Automation/voice-to-report",
+      "name": "voice-to-report",
+      "category": "3_DDC_Insights",
+      "subcategory": "Field-Automation",
+      "description": "Convert voice recordings to structured construction reports. Field workers speak, AI transcribes and formats. Supports daily reports, safety observations, progress updates.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Field-Automation\\voice-to-report\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Open-Data-Transparency/uberization-readiness",
+      "name": "uberization-readiness",
+      "category": "3_DDC_Insights",
+      "subcategory": "Open-Data-Transparency",
+      "description": "Assess company readiness for construction industry uberization. Analyze data transparency, process automation, and competitive positioning against open data platforms.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Open-Data-Transparency\\uberization-readiness\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Safety-Quality/compliance-tracker",
+      "name": "compliance-tracker",
+      "category": "3_DDC_Insights",
+      "subcategory": "Safety-Quality",
+      "description": "Track regulatory compliance for construction projects. Monitor permits, certifications, inspections, and regulatory requirements with automated alerts and reporting.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Safety-Quality\\compliance-tracker\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Safety-Quality/incident-reporting",
+      "name": "incident-reporting",
+      "category": "3_DDC_Insights",
+      "subcategory": "Safety-Quality",
+      "description": "Construction safety incident reporting and analysis. Capture incidents, conduct investigations, track corrective actions, and analyze trends for prevention.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Safety-Quality\\incident-reporting\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Safety-Quality/quality-control-workflow",
+      "name": "quality-control-workflow",
+      "category": "3_DDC_Insights",
+      "subcategory": "Safety-Quality",
+      "description": "Construction quality control workflow automation. Manage QC inspections, track defects, generate NCRs, and ensure specification compliance throughout the project.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Safety-Quality\\quality-control-workflow\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Safety-Quality/safety-inspection-checklist",
+      "name": "safety-inspection-checklist",
+      "category": "3_DDC_Insights",
+      "subcategory": "Safety-Quality",
+      "description": "Digital safety inspection checklists for construction sites. Generate, conduct, and track safety inspections with automated reporting and compliance monitoring.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Safety-Quality\\safety-inspection-checklist\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Safety-Quality/toolbox-talk-generator",
+      "name": "toolbox-talk-generator",
+      "category": "3_DDC_Insights",
+      "subcategory": "Safety-Quality",
+      "description": "Generate safety toolbox talks for construction crews. Create contextual safety briefings based on weather, work activities, and recent incidents. Support multiple languages.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Safety-Quality\\toolbox-talk-generator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Schedule-Optimization/critical-path-analyzer",
+      "name": "critical-path-analyzer",
+      "category": "3_DDC_Insights",
+      "subcategory": "Schedule-Optimization",
+      "description": "Analyze construction schedule critical path. Identify critical activities, calculate float, simulate schedule impacts, and optimize project duration.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Schedule-Optimization\\critical-path-analyzer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Schedule-Optimization/delay-analysis",
+      "name": "delay-analysis",
+      "category": "3_DDC_Insights",
+      "subcategory": "Schedule-Optimization",
+      "description": "Analyze construction schedule delays for claims and recovery. Perform time impact analysis, identify delay causes, calculate damages, and document for disputes.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Schedule-Optimization\\delay-analysis\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Schedule-Optimization/look-ahead-scheduler",
+      "name": "look-ahead-scheduler",
+      "category": "3_DDC_Insights",
+      "subcategory": "Schedule-Optimization",
+      "description": "Generate rolling look-ahead schedules for construction. Create 2-week, 3-week, or 6-week look-aheads with constraint analysis and crew coordination.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Schedule-Optimization\\look-ahead-scheduler\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Schedule-Optimization/resource-allocation-optimizer",
+      "name": "resource-allocation-optimizer",
+      "category": "3_DDC_Insights",
+      "subcategory": "Schedule-Optimization",
+      "description": "Optimize construction resource allocation across activities. Level resources, resolve over-allocations, and balance workload while minimizing schedule impact.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Schedule-Optimization\\resource-allocation-optimizer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "3_DDC_Insights/Schedule-Optimization/schedule-compression",
+      "name": "schedule-compression",
+      "category": "3_DDC_Insights",
+      "subcategory": "Schedule-Optimization",
+      "description": "Compress construction schedules using crashing and fast-tracking techniques. Analyze cost-time tradeoffs and find optimal acceleration strategies.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\3_DDC_Insights\\Schedule-Optimization\\schedule-compression\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Contract-Legal/change-order-manager",
+      "name": "change-order-manager",
+      "category": "4_DDC_Curated",
+      "subcategory": "Contract-Legal",
+      "description": "Manage construction change orders from request to approval. Track costs, schedule impacts, and maintain audit trail for dispute prevention.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Contract-Legal\\change-order-manager\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Contract-Legal/claims-documentation",
+      "name": "claims-documentation",
+      "category": "4_DDC_Curated",
+      "subcategory": "Contract-Legal",
+      "description": "Document construction claims for disputes and recovery. Compile evidence, calculate damages, track notice requirements, and prepare claim packages.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Contract-Legal\\claims-documentation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Contract-Legal/contract-clause-extractor",
+      "name": "contract-clause-extractor",
+      "category": "4_DDC_Curated",
+      "subcategory": "Contract-Legal",
+      "description": "Extract and analyze key clauses from construction contracts. Identify payment terms, change order procedures, dispute resolution, warranties, and risk allocation provisions.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Contract-Legal\\contract-clause-extractor\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Contract-Legal/lien-waiver-tracker",
+      "name": "lien-waiver-tracker",
+      "category": "4_DDC_Curated",
+      "subcategory": "Contract-Legal",
+      "description": "Track and manage construction lien waivers. Monitor conditional and unconditional waivers, ensure compliance before payments, and prevent lien exposure.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Contract-Legal\\lien-waiver-tracker\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Data-Validation/input-validation",
+      "name": "input-validation",
+      "category": "4_DDC_Curated",
+      "subcategory": "Data-Validation",
+      "description": "Validate construction data inputs before processing: cost estimates, schedules, BIM data, field reports. Catch errors early with domain-specific rules.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Data-Validation\\input-validation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Data-Validation/schema-validation",
+      "name": "schema-validation",
+      "category": "4_DDC_Curated",
+      "subcategory": "Data-Validation",
+      "description": "JSON/data schema validation for construction data exchange: API payloads, file imports, BIM exports. Ensure data structure compliance before processing.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Data-Validation\\schema-validation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Document-Generation/docx-construction",
+      "name": "docx-construction",
+      "category": "4_DDC_Curated",
+      "subcategory": "Document-Generation",
+      "description": "Word document generation for construction: contracts, proposals, reports, specifications, transmittals. Template-based with dynamic content insertion.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Document-Generation\\docx-construction\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Document-Generation/email-construction",
+      "name": "email-construction",
+      "category": "4_DDC_Curated",
+      "subcategory": "Document-Generation",
+      "description": "Email generation for construction workflows: RFI responses, submittal transmittals, meeting notices, change order notifications. Professional templates with context-aware content.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Document-Generation\\email-construction\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Document-Generation/pdf-construction",
+      "name": "pdf-construction",
+      "category": "4_DDC_Curated",
+      "subcategory": "Document-Generation",
+      "description": "PDF processing for construction documents: RFIs, submittals, specifications, drawing packages. Extract data, merge packages, fill forms.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Document-Generation\\pdf-construction\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Document-Generation/pptx-construction",
+      "name": "pptx-construction",
+      "category": "4_DDC_Curated",
+      "subcategory": "Document-Generation",
+      "description": "PowerPoint generation for construction: project updates, stakeholder presentations, progress reports, bid presentations. Automated slide creation with charts and data.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Document-Generation\\pptx-construction\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Document-Generation/xlsx-construction",
+      "name": "xlsx-construction",
+      "category": "4_DDC_Curated",
+      "subcategory": "Document-Generation",
+      "description": "Excel/spreadsheet processing for construction: estimates, schedules, tracking logs, quantity takeoffs. Formulas, formatting, analysis.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Document-Generation\\xlsx-construction\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Financial-Management/budget-variance-analyzer",
+      "name": "budget-variance-analyzer",
+      "category": "4_DDC_Curated",
+      "subcategory": "Financial-Management",
+      "description": "Analyze construction budget variances. Compare estimated vs actual costs, identify trends, forecast final costs, and generate variance reports for cost control.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Financial-Management\\budget-variance-analyzer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Financial-Management/cashflow-forecaster",
+      "name": "cashflow-forecaster",
+      "category": "4_DDC_Curated",
+      "subcategory": "Financial-Management",
+      "description": "Forecast construction project cash flow. Project income and expenses, identify funding gaps, and optimize payment timing for improved financial management.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Financial-Management\\cashflow-forecaster\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Financial-Management/payment-application-processor",
+      "name": "payment-application-processor",
+      "category": "4_DDC_Curated",
+      "subcategory": "Financial-Management",
+      "description": "Process construction payment applications. Validate schedule of values, calculate retainage, track billing status, and generate G702/G703 forms.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Financial-Management\\payment-application-processor\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Financial-Management/retention-tracker",
+      "name": "retention-tracker",
+      "category": "4_DDC_Curated",
+      "subcategory": "Financial-Management",
+      "description": "Track construction retainage/retention amounts. Monitor held amounts by subcontractor, track release conditions, and manage retainage billing.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Financial-Management\\retention-tracker\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Prompt-Engineering/few-shot-examples",
+      "name": "few-shot-examples",
+      "category": "4_DDC_Curated",
+      "subcategory": "Prompt-Engineering",
+      "description": "Curated few-shot examples for construction AI tasks: classification, extraction, analysis. Domain-specific examples for improved LLM performance.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Prompt-Engineering\\few-shot-examples\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Prompt-Engineering/prompt-templates",
+      "name": "prompt-templates",
+      "category": "4_DDC_Curated",
+      "subcategory": "Prompt-Engineering",
+      "description": "Reusable prompt templates for construction AI tasks: cost estimation, schedule analysis, document processing, BIM queries. Structured prompts for consistent results.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Prompt-Engineering\\prompt-templates\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Quality-Assurance/continuous-learning",
+      "name": "continuous-learning-construction",
+      "category": "4_DDC_Curated",
+      "subcategory": "Quality-Assurance",
+      "description": "Automatically extract patterns, best practices, and reusable knowledge from construction automation sessions to improve future performance.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Quality-Assurance\\continuous-learning\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Quality-Assurance/security-review-construction",
+      "name": "security-review-construction",
+      "category": "4_DDC_Curated",
+      "subcategory": "Quality-Assurance",
+      "description": "Security review checklist for construction software systems. Use when building integrations, APIs, data pipelines, or dashboards for construction projects.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Quality-Assurance\\security-review-construction\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "4_DDC_Curated/Quality-Assurance/verification-loop-construction",
+      "name": "verification-loop-construction",
+      "category": "4_DDC_Curated",
+      "subcategory": "Quality-Assurance",
+      "description": "Comprehensive verification system for construction automation deliverables. Use after completing estimates, schedules, reports, or data processing tasks to ensure quality.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\4_DDC_Curated\\Quality-Assurance\\verification-loop-construction\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/ai-act-compliance",
+      "name": "ai-act-compliance",
+      "category": "5_DDC_Innovative",
+      "subcategory": "ai-act-compliance",
+      "description": "Check construction AI systems against the EU AI Act (Regulation 2024/1689): classify risk of estimation, scheduling, CV and agent tools, document transparency, keep human oversight. Use when deploying or auditing AI in construction.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\ai-act-compliance\\SKILL.md",
+      "has_instructions": false
+    },
+    {
+      "id": "5_DDC_Innovative/ai-agent-orchestration",
+      "name": "ai-agent-orchestration",
+      "category": "5_DDC_Innovative",
+      "subcategory": "ai-agent-orchestration",
+      "description": "Orchestrate multiple AI agents for construction workflows: estimator, scheduler, document, QA and safety agents coordinated by a supervisor agent, with human checkpoints. Use when automating end-to-end project processes with agentic AI.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\ai-agent-orchestration\\SKILL.md",
+      "has_instructions": false
+    },
+    {
+      "id": "5_DDC_Innovative/as-built-documentation",
+      "name": "as-built-documentation",
+      "category": "5_DDC_Innovative",
+      "subcategory": "as-built-documentation",
+      "description": "Automate as-built documentation and digital handover for construction. Compile project records, generate O&M manuals, create asset databases, and ensure complete project closeout.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\as-built-documentation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/bim-visual-programming-automation",
+      "name": "bim-visual-programming-automation",
+      "category": "5_DDC_Innovative",
+      "subcategory": "bim-visual-programming-automation",
+      "description": "Automate BIM workflows using visual programming and Python. Create parametric schedules, export data, batch modify elements, and integrate with external data sources.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\bim-visual-programming-automation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/capacity-planning",
+      "name": "capacity-planning",
+      "category": "5_DDC_Innovative",
+      "subcategory": "capacity-planning",
+      "description": "Plan organizational capacity for construction projects. Forecast resource needs, identify capacity gaps, and support strategic planning for project pursuit and staffing.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\capacity-planning\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/change-order-analysis",
+      "name": "change-order-analysis",
+      "category": "5_DDC_Innovative",
+      "subcategory": "change-order-analysis",
+      "description": "Analyze and predict construction change orders using ML. Classify change order types, predict costs and schedule impacts, identify patterns, and optimize approval workflows.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\change-order-analysis\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/clash-detection-analysis",
+      "name": "clash-detection-analysis",
+      "category": "5_DDC_Innovative",
+      "subcategory": "clash-detection-analysis",
+      "description": "Detect and analyze geometric clashes between BIM elements. Identify hard clashes, soft clashes, and workflow conflicts using spatial analysis and rule-based detection.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\clash-detection-analysis\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/contractor-matching-ai",
+      "name": "contractor-matching-ai",
+      "category": "5_DDC_Innovative",
+      "subcategory": "contractor-matching-ai",
+      "description": "AI-powered contractor matching and selection for construction projects. Analyze contractor capabilities, past performance, certifications, and project requirements to recommend optimal matches.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\contractor-matching-ai\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/defect-detection-ai",
+      "name": "defect-detection-ai",
+      "category": "5_DDC_Innovative",
+      "subcategory": "defect-detection-ai",
+      "description": "AI-powered construction defect detection using computer vision. Identify cracks, spalling, corrosion, and other defects in concrete, steel, and building components from images and video.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\defect-detection-ai\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/digital-twin-sync",
+      "name": "digital-twin-sync",
+      "category": "5_DDC_Innovative",
+      "subcategory": "digital-twin-sync",
+      "description": "Synchronize construction digital twins with real-time data. Connect BIM models with IoT sensors, progress updates, and field data for live project visualization and monitoring.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\digital-twin-sync\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/document-classification-nlp",
+      "name": "document-classification-nlp",
+      "category": "5_DDC_Innovative",
+      "subcategory": "document-classification-nlp",
+      "description": "Automatically classify and extract information from construction documents using NLP. Categorize RFIs, submittals, change orders, specifications, and contracts.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\document-classification-nlp\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/drone-site-survey",
+      "name": "drone-site-survey",
+      "category": "5_DDC_Innovative",
+      "subcategory": "drone-site-survey",
+      "description": "Process drone survey data for construction sites. Generate orthomosaics, DEMs, point clouds, calculate volumes, track progress, and integrate with BIM models for comparison.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\drone-site-survey\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/embodied-carbon-esg",
+      "name": "embodied-carbon-esg",
+      "category": "5_DDC_Innovative",
+      "subcategory": "embodied-carbon-esg",
+      "description": "Estimate embodied carbon and produce ESG/climate reporting for construction: LCA per work item, material-based carbon factors, EU taxonomy and CSRD alignment. Use when a project needs carbon estimates or sustainability reporting.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\embodied-carbon-esg\\SKILL.md",
+      "has_instructions": false
+    },
+    {
+      "id": "5_DDC_Innovative/energy-simulation",
+      "name": "energy-simulation",
+      "category": "5_DDC_Innovative",
+      "subcategory": "energy-simulation",
+      "description": "Building energy simulation and analysis for construction. Calculate heating/cooling loads, evaluate envelope performance, optimize HVAC sizing, and ensure energy code compliance.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\energy-simulation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/enterprise-risk-aggregator",
+      "name": "enterprise-risk-aggregator",
+      "category": "5_DDC_Innovative",
+      "subcategory": "enterprise-risk-aggregator",
+      "description": "Aggregate and analyze risks across construction project portfolio. Identify correlated risks, systemic exposures, and portfolio-level risk mitigation strategies.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\enterprise-risk-aggregator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/environmental-monitoring",
+      "name": "environmental-monitoring",
+      "category": "5_DDC_Innovative",
+      "subcategory": "environmental-monitoring",
+      "description": "Monitor environmental conditions on construction sites. Track air quality, noise levels, vibration, dust, and weather to ensure compliance and worker safety.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\environmental-monitoring\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/equipment-telematics",
+      "name": "equipment-telematics",
+      "category": "5_DDC_Innovative",
+      "subcategory": "equipment-telematics",
+      "description": "Integrate and analyze telematics data from heavy construction equipment. Track location, utilization, fuel consumption, maintenance needs, and operator behavior.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\equipment-telematics\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/generative-ai-design",
+      "name": "generative-ai-design",
+      "category": "5_DDC_Innovative",
+      "subcategory": "generative-ai-design",
+      "description": "Generative design for construction: text-to-BIM concepts, option generation, and AI-assisted design iteration with cost and carbon feedback. Use when exploring early design options with AI.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\generative-ai-design\\SKILL.md",
+      "has_instructions": false
+    },
+    {
+      "id": "5_DDC_Innovative/ifc-data-extraction",
+      "name": "ifc-data-extraction",
+      "category": "5_DDC_Innovative",
+      "subcategory": "ifc-data-extraction",
+      "description": "Extract structured data from IFC (Industry Foundation Classes) files using IfcOpenShell. Parse BIM models, extract quantities, properties, spatial relationships, and export to various formats.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\ifc-data-extraction\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/labor-productivity-analytics",
+      "name": "labor-productivity-analytics",
+      "category": "5_DDC_Innovative",
+      "subcategory": "labor-productivity-analytics",
+      "description": "Analyze construction labor productivity using data analytics. Track worker performance, identify inefficiencies, predict resource needs, and optimize crew allocation for maximum efficiency.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\labor-productivity-analytics\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/material-passports-circular",
+      "name": "material-passports-circular",
+      "category": "5_DDC_Innovative",
+      "subcategory": "material-passports-circular",
+      "description": "Material passports and circular construction: generate per-element material inventories from BOQ/BIM, mark reuse potential and recycled content, and prepare deconstruction data. Use for circular-economy and EU Taxonomy-aligned projects.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\material-passports-circular\\SKILL.md",
+      "has_instructions": false
+    },
+    {
+      "id": "5_DDC_Innovative/material-tracking-iot",
+      "name": "material-tracking-iot",
+      "category": "5_DDC_Innovative",
+      "subcategory": "material-tracking-iot",
+      "description": "IoT-based material tracking for construction sites. Monitor material delivery, storage conditions, usage, and inventory with sensors, RFID, GPS, and real-time dashboards.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\material-tracking-iot\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/n8n-workflow-automation",
+      "name": "n8n-workflow-automation",
+      "category": "5_DDC_Innovative",
+      "subcategory": "n8n-workflow-automation",
+      "description": "Build no-code/low-code automation workflows for construction using n8n. Automate data extraction, cost estimation, report generation, and system integrations without writing code.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\n8n-workflow-automation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/open-construction-estimate",
+      "name": "open-construction-estimate",
+      "category": "5_DDC_Innovative",
+      "subcategory": "open-construction-estimate",
+      "description": "Access and utilize open construction pricing databases. Match BIM elements to standardized work items, calculate costs using public unit price databases with 55,000+ work items.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\open-construction-estimate\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/permit-tracking-automation",
+      "name": "permit-tracking-automation",
+      "category": "5_DDC_Innovative",
+      "subcategory": "permit-tracking-automation",
+      "description": "Automate construction permit tracking and management. Monitor application status, track renewal deadlines, manage document requirements, and integrate with municipal systems.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\permit-tracking-automation\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/portfolio-dashboard",
+      "name": "portfolio-dashboard",
+      "category": "5_DDC_Innovative",
+      "subcategory": "portfolio-dashboard",
+      "description": "Multi-project portfolio analytics dashboard. Aggregate KPIs across projects, track portfolio health, compare performance, and support executive decision-making.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\portfolio-dashboard\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/prefab-optimization",
+      "name": "prefab-optimization",
+      "category": "5_DDC_Innovative",
+      "subcategory": "prefab-optimization",
+      "description": "Optimize prefabrication and modular construction workflows. Plan module sequencing, factory scheduling, transportation logistics, and on-site assembly for maximum efficiency.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\prefab-optimization\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/progress-monitoring-cv",
+      "name": "progress-monitoring-cv",
+      "category": "5_DDC_Innovative",
+      "subcategory": "progress-monitoring-cv",
+      "description": "Monitor construction progress using computer vision. Analyze site photos and drone imagery to track work completion, detect safety issues, and compare against BIM models.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\progress-monitoring-cv\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/resource-pool-optimizer",
+      "name": "resource-pool-optimizer",
+      "category": "5_DDC_Innovative",
+      "subcategory": "resource-pool-optimizer",
+      "description": "Optimize shared resource pools across multiple construction projects. Balance resource allocation, minimize conflicts, and maximize utilization across the portfolio.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\resource-pool-optimizer\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/risk-assessment-ml",
+      "name": "risk-assessment-ml",
+      "category": "5_DDC_Innovative",
+      "subcategory": "risk-assessment-ml",
+      "description": "Apply machine learning for construction project risk assessment. Predict schedule delays, cost overruns, and safety incidents using historical data and project characteristics.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\risk-assessment-ml\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/safety-compliance-checker",
+      "name": "safety-compliance-checker",
+      "category": "5_DDC_Innovative",
+      "subcategory": "safety-compliance-checker",
+      "description": "Automated safety compliance verification for construction sites. Check PPE usage, zone access, working at heights regulations, and generate compliance reports using rule-based and ML approaches.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\safety-compliance-checker\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/sensor-data-aggregator",
+      "name": "sensor-data-aggregator",
+      "category": "5_DDC_Innovative",
+      "subcategory": "sensor-data-aggregator",
+      "description": "Aggregate and analyze IoT sensor data from construction sites. Collect data from multiple sensor types, detect anomalies, and trigger alerts for safety and quality monitoring.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\sensor-data-aggregator\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/site-logistics-optimization",
+      "name": "site-logistics-optimization",
+      "category": "5_DDC_Innovative",
+      "subcategory": "site-logistics-optimization",
+      "description": "Optimize construction site logistics including material delivery scheduling, crane positioning, storage area allocation, and traffic flow using operations research and simulation.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\site-logistics-optimization\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "5_DDC_Innovative/weather-impact-analysis",
+      "name": "weather-impact-analysis",
+      "category": "5_DDC_Innovative",
+      "subcategory": "weather-impact-analysis",
+      "description": "Analyze weather data impact on construction schedules. Predict weather delays, optimize work scheduling based on forecasts, and calculate weather-related risk factors for project planning.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\5_DDC_Innovative\\weather-impact-analysis\\SKILL.md",
+      "has_instructions": true
+    },
+    {
+      "id": "6_OpenConstructionERP/oce-bim-takeoff",
+      "name": "oce-bim-takeoff",
+      "category": "6_OpenConstructionERP",
+      "subcategory": "oce-bim-takeoff",
+      "description": "CAD/BIM takeoff in OpenConstructionERP: upload Revit/IFC/DWG/DGN models, browse elements, bulk-link them to BOQ lines, measure DWG drawings and PDF plans, and push quantities into the estimate. Use for any model-based quantification workflow.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\6_OpenConstructionERP\\oce-bim-takeoff\\SKILL.md",
+      "has_instructions": false
+    },
+    {
+      "id": "6_OpenConstructionERP/oce-cost-browser",
+      "name": "oce-cost-browser",
+      "category": "6_OpenConstructionERP",
+      "subcategory": "oce-cost-browser",
+      "description": "Browse and search the OpenConstructionERP cost database: classification tree, SQL and semantic search, autocomplete, certainty badges, and the resource catalog. Use when a user wants to explore cost data without building a BOQ yet.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\6_OpenConstructionERP\\oce-cost-browser\\SKILL.md",
+      "has_instructions": false
+    },
+    {
+      "id": "6_OpenConstructionERP/oce-estimate-boq",
+      "name": "oce-estimate-boq",
+      "category": "6_OpenConstructionERP",
+      "subcategory": "oce-estimate-boq",
+      "description": "Create bills of quantities and estimates in OpenConstructionERP: search cost items, build BOQ sections, link BIM elements in bulk, validate the BOQ, and export GAEB/XLSX/JSON. Use for any estimating workflow on the platform.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\6_OpenConstructionERP\\oce-estimate-boq\\SKILL.md",
+      "has_instructions": false
+    },
+    {
+      "id": "6_OpenConstructionERP/oce-field-ops",
+      "name": "oce-field-ops",
+      "category": "6_OpenConstructionERP",
+      "subcategory": "oce-field-ops",
+      "description": "Field operations in OpenConstructionERP: punch list, daily diary, HSE observations and task tracking on site. Use when automating construction site workflows (deficiencies, diaries, safety, site tasks).",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\6_OpenConstructionERP\\oce-field-ops\\SKILL.md",
+      "has_instructions": false
+    },
+    {
+      "id": "6_OpenConstructionERP/oce-geo-coordination",
+      "name": "oce-geo-coordination",
+      "category": "6_OpenConstructionERP",
+      "subcategory": "oce-geo-coordination",
+      "description": "Portfolio mapping and model coordination in OpenConstructionERP: the 3D geo hub (Cesium), the coordination hub with clash AI, and geo-anchored projects. Use for multi-project portfolio views and BIM clash workflows.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\6_OpenConstructionERP\\oce-geo-coordination\\SKILL.md",
+      "has_instructions": false
+    },
+    {
+      "id": "6_OpenConstructionERP/oce-load-cost-bases",
+      "name": "oce-load-cost-bases",
+      "category": "6_OpenConstructionERP",
+      "subcategory": "oce-load-cost-bases",
+      "description": "Load national and market cost bases into OpenConstructionERP: the 8 national bases (Turkey Birim Fiyat, China Dinge, Brazil SINAPI, Spain BCCA, Italy Prezzario Toscana, Greece GGDE, Vietnam Dinh Muc, Indonesia AHSP), the 30 global markets, and 48 PPP market catalogs per base. Use when importing a cost database, repricing into a market, or troubleshooting a load.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\6_OpenConstructionERP\\oce-load-cost-bases\\SKILL.md",
+      "has_instructions": false
+    },
+    {
+      "id": "6_OpenConstructionERP/oce-mcp-integration",
+      "name": "oce-mcp-integration",
+      "category": "6_OpenConstructionERP",
+      "subcategory": "oce-mcp-integration",
+      "description": "Connect OpenConstructionERP to AI coding assistants via MCP (Model Context Protocol): expose costs, BOQ, BIM and catalog endpoints as MCP tools so Claude Code / Antigravity / OpenCode can drive the platform. Use when wiring an assistant to the ERP.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\6_OpenConstructionERP\\oce-mcp-integration\\SKILL.md",
+      "has_instructions": false
+    },
+    {
+      "id": "6_OpenConstructionERP/oce-platform-overview",
+      "name": "oce-platform-overview",
+      "category": "6_OpenConstructionERP",
+      "subcategory": "oce-platform-overview",
+      "description": "Guide to OpenConstructionERP: architecture, modules, API surface and quick start. Use when starting any OpenConstructionERP work, onboarding a user to the platform, or deciding which module/endpoint to use.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\6_OpenConstructionERP\\oce-platform-overview\\SKILL.md",
+      "has_instructions": false
+    },
+    {
+      "id": "6_OpenConstructionERP/oce-property-dev",
+      "name": "oce-property-dev",
+      "category": "6_OpenConstructionERP",
+      "subcategory": "oce-property-dev",
+      "description": "Property development lifecycle in OpenConstructionERP: lead to SPA to handover — feasibility, budgeting from cost bases, sales tracking and construction handover. Use for residential/commercial development projects.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\6_OpenConstructionERP\\oce-property-dev\\SKILL.md",
+      "has_instructions": false
+    },
+    {
+      "id": "6_OpenConstructionERP/oce-scheduling-4d5d",
+      "name": "oce-scheduling-4d5d",
+      "category": "6_OpenConstructionERP",
+      "subcategory": "oce-scheduling-4d5d",
+      "description": "4D scheduling and 5D cost modelling in OpenConstructionERP: build task schedules, link tasks to BIM elements and BOQ lines, roll up the cost model over time, and export Gantt/sequence views. Use for schedule-cost integration workflows.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\6_OpenConstructionERP\\oce-scheduling-4d5d\\SKILL.md",
+      "has_instructions": false
+    },
+    {
+      "id": "6_OpenConstructionERP/oce-tendering",
+      "name": "oce-tendering",
+      "category": "6_OpenConstructionERP",
+      "subcategory": "oce-tendering",
+      "description": "Tendering and reporting in OpenConstructionERP: prepare tender BOQs, compare bids, manage risks, and generate reports (weekly, monthly, closeout). Use when a project goes to tender or needs reporting.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\6_OpenConstructionERP\\oce-tendering\\SKILL.md",
+      "has_instructions": false
+    },
+    {
+      "id": "6_OpenConstructionERP/oce-validation-engine",
+      "name": "oce-validation-engine",
+      "category": "6_OpenConstructionERP",
+      "subcategory": "oce-validation-engine",
+      "description": "Use the OpenConstructionERP validation engine: rule packs (BOQ quality, DIN 276, NRM, GAEB, MasterFormat, DPGF) that check estimates at import time and on demand. Use when verifying BOQ correctness or writing custom validation rules.",
+      "skill_md": "E:\\AI\\02_active-engines\\ddc-construction-skills\\6_OpenConstructionERP\\oce-validation-engine\\SKILL.md",
+      "has_instructions": false
+    }
+  ]
+}

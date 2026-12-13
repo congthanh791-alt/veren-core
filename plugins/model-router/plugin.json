@@ -1,0 +1,5 @@
+{
+  "name": "model-router",
+  "version": "1.1.0",
+  "description": "Smart model tiering rule, SessionStart quota check hook, model-advisor skill, and dsh parallel coordination skill for Antigravity."
+}

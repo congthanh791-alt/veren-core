@@ -1,0 +1,12 @@
+{
+  "name": "autocad-mcp",
+  "displayName": "AutoCAD MCP Pro",
+  "description": "AutoCAD MCP server (COM + ezdxf dual engine) with 240+ tools to draw, edit, inspect, render, and extract takeoffs from live AutoCAD 2024 or headless DXF/DWG files.",
+  "version": "1.8.0",
+  "repository": "https://github.com/U-C4N/Autocad-MCP",
+  "suggestedPrompts": [
+    "Kết nối với bản vẽ AutoCAD 2024 đang mở, liệt kê thông tin bản vẽ và danh sách layer",
+    "Kiểm tra bản vẽ hiện tại bằng drawing_critique và chụp ảnh màn hình cửa sổ AutoCAD",
+    "Mở file DXF ở chế độ headless, thống kê block/chiều dài tuyến và xuất bảng khối lượng"
+  ]
+}

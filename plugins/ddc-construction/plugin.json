@@ -1,0 +1,17 @@
+{
+  "name": "ddc-construction",
+  "displayName": "DDC Construction Skills",
+  "description": "238 Data-Driven Construction AI skills for BIM (IFC/Revit/DWG), CWICR cost estimating, BOQ, 4D/5D scheduling, site analytics, n8n workflows, and OpenConstructionERP.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Data-Driven Construction (packaged for Antigravity)",
+    "url": "https://datadrivenconstruction.io"
+  },
+  "homepage": "https://datadrivenconstruction.io",
+  "repository": "https://github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
+  "suggestedPrompts": [
+    "Tìm skill DDC phù hợp để bóc tách khối lượng (QTO) từ file IFC/Revit sang Excel",
+    "Dùng bộ skill DDC xây dựng quy trình dự toán chi phí (BOQ / CWICR) cho công trình",
+    "Liệt kê các skill DDC về OpenConstructionERP hoặc tự động hóa báo cáo công trường n8n"
+  ]
+}

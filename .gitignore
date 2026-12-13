@@ -1,0 +1,46 @@
+# Bao ve tuyet doi: Khong bao gio day du lieu nhay cam, CSDL noi bo, ho so that, hay API key len GitHub
+
+# Databases & RAG vector stores
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+rag-db/
+
+# Secrets, tokens, credentials
+.env
+.env.*
+*secret*
+*token*
+*recovery*
+mcp_config.json
+*.key
+*.pem
+
+# Runtime artifacts, caches, dependencies
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+*.log
+*.tmp
+
+# Du lieu & ho so hanh chinh that (khong thuoc ma nguon/template)
+nhat-ky-pcre/
+*.pdf
+*.xlsx
+*.xlsm
+!skills/**/assets/*.xlsx
+!skills/**/templates/*.xlsx
+# Cho phep file template/test mau nho trong skill, chan docx du lieu that o root
+*.docx
+!skills/**/*.docx
+!plugins/**/*.docx
+
+# Reports thay doi theo may
+brain/_governance/reports/

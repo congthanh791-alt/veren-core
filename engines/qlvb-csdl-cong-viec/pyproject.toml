@@ -1,0 +1,11 @@
+[project]
+name = "qlvb-csdl-cong-viec"
+version = "0.2.0"
+description = "Co so du lieu cong viec QLVB, kho van ban va dieu hanh P-C-R-E xa Binh Chau"
+requires-python = ">=3.11"
+dependencies = [
+    "lxml>=5.0.0",
+    "openpyxl>=3.1.2",
+    "pymupdf>=1.24.0",
+    "python-docx>=1.1.0",
+]

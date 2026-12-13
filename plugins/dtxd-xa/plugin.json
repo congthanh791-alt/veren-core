@@ -1,0 +1,13 @@
+{
+  "name": "dtxd-xa",
+  "displayName": "Đầu tư xây dựng cấp xã - 5 chủ thể rà soát",
+  "version": "1.0.0",
+  "description": "Hệ 1 agent điều phối (vai UBND xã) và 5 agent chuyên môn độc lập: tư vấn thẩm tra, thẩm định, lựa chọn nhà thầu, quản lý dự án, thanh tra - kiểm toán. Các agent rà soát hồ sơ đầu tư xây dựng, mọi kết luận đều trích dẫn kho pháp lý đã kiểm chứng.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Khởi tạo dự án mới: Đường giao thông thôn 3, tổng mức 40 tỷ, vốn ngân sách xã",
+    "Rà soát toàn diện dự án MAU-001",
+    "Rà soát giai đoạn lựa chọn nhà thầu dự án MAU-001 theo góc nhìn thanh tra"
+  ],
+  "author": { "name": "UBND xã" }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "opentakeoff",
+  "displayName": "OpenTakeoff",
+  "description": "Local construction plan takeoff engine with 70 MCP tools for measuring PDF floor plans, verifying scale, tracing rooms, estimating costs, and exporting marked-up PDFs.",
+  "version": "0.9.117",
+  "author": {
+    "name": "Kentucky AI (packaged locally for Antigravity)",
+    "url": "https://kentucky-ai.com"
+  },
+  "homepage": "https://opentakeoff.kentucky-ai.com",
+  "repository": "https://github.com/Kentucky-ai/opentakeoff",
+  "suggestedPrompts": [
+    "Mở bản vẽ mẫu demo/sample-finish-plan.pdf, đọc tỷ lệ, đo phòng 134 bằng MCP và xuất PDF có đánh dấu",
+    "Phân tích bản vẽ mặt bằng PDF của tôi, nhận diện bảng finish schedule và tính diện tích từng phòng",
+    "Hướng dẫn mở OpenTakeoff Web Canvas cục bộ và nhập kết quả takeoff để duyệt"
+  ]
+}
