@@ -129,7 +129,8 @@ if (Test-Path $Staging) { Remove-Item $Staging -Recurse -Force }
 Invoke-RoboClean -Src $CoreRoot -Dst $Staging -ExcludeDirs @(".git")
 
 foreach ($TargetDir in @($LocalCoreDir, $DriveBackupDir)) {
-    if (Test-Path (Split-Path $TargetDir -Parent)) {
+    $DriveRoot = [System.IO.Path]::GetPathRoot($TargetDir)
+    if (Test-Path $DriveRoot) {
         if (-not (Test-Path $TargetDir)) { New-Item -ItemType Directory -Path $TargetDir -Force | Out-Null }
         $ZipDest = Join-Path $TargetDir $ZipName
         Compress-Archive -Path "$Staging\*" -DestinationPath $ZipDest -CompressionLevel Optimal -Force
