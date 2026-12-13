@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:21:06.244Z",
+  "generatedAt": "2026-12-13T19:27:12.122Z",
   "fromCache": false,
   "survivalMode": "survival",
   "effectiveSurvival": "survival",
@@ -8,7 +8,7 @@
     "exe": "C:\\Users\\Thanh\\.gemini\\bin\\agy.exe",
     "geminiWeekly": 71,
     "geminiWeeklyReset": "2026-12-20T00:58:15Z",
-    "gemini5h": 88,
+    "gemini5h": 87,
     "gemini5hReset": "2026-12-13T19:45:57Z",
     "claudeWeekly": 0,
     "claudeWeeklyReset": "2026-12-17T15:18:25Z",
@@ -64,7 +64,7 @@
     {
       "role": "Kiến trúc & Điều phối",
       "pick": "Antigravity (Gemini 4 Neon / Orchestrator)",
-      "reason": "Gemini còn 71% tuần (88% 5h)"
+      "reason": "Gemini còn 71% tuần (87% 5h)"
     },
     {
       "role": "Code song song tốc độ cao",
